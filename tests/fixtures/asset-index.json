@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "analysisVersion": "synthetic-reference-v1",
+  "timeBase": [1, 1000000],
+  "assets": [
+    {
+      "id": "A",
+      "kind": "video",
+      "durationUs": 16000000,
+      "events": [
+        {
+          "id": "tone-A",
+          "sourceUs": [8000000, 11000000],
+          "frameUs": [8000000, 9000000, 10000000],
+          "facts": ["蓝底白块水平移动", "第 8 至 11 秒有 880 Hz 测试音"],
+          "inferences": []
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "kind": "video",
+      "durationUs": 16000000,
+      "events": [
+        {
+          "id": "tone-B",
+          "sourceUs": [0, 2000000],
+          "frameUs": [0, 1000000],
+          "facts": ["橙红底白块垂直移动", "前两秒有 660 Hz 测试音"],
+          "inferences": []
+        }
+      ]
+    },
+    {
+      "id": "bed",
+      "kind": "audio",
+      "durationUs": 30000000,
+      "events": [
+        {
+          "id": "calibration",
+          "sourceUs": [0, 30000000],
+          "frameUs": [],
+          "facts": ["连续 220 Hz 校准音"],
+          "inferences": []
+        }
+      ]
+    }
+  ]
+}

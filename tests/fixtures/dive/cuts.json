@@ -1,0 +1,48 @@
+{
+  "v": 1,
+  "sourceId": "dialogue",
+  "fingerprint": "fd662a4befccc562c7bef87aa66b5ae627eb32ceeb65c092a1f7c5ce76717370",
+  "clip": {
+    "id": "c7", "sourceId": "dialogue",
+    "fingerprint": "fd662a4befccc562c7bef87aa66b5ae627eb32ceeb65c092a1f7c5ce76717370",
+    "track": "video", "mapping": "original", "timelineStartTick": 0,
+    "sourceStartTick": 0, "durationTick": 5644800000
+  },
+  "events": [
+    {"id":"cut-2s","kind":"shot","sourceUs":2000000},
+    {"id":"cut-4s","kind":"shot","sourceUs":4000000},
+    {"id":"cut-6s","kind":"shot","sourceUs":6000000},
+    {"id":"speech-1","kind":"speech","sourceUs":1030000,"endUs":2620000},
+    {"id":"speech-2","kind":"speech","sourceUs":2820000,"endUs":5090000},
+    {"id":"speech-scan-1","kind":"coverage","sourceUs":0,"endUs":8000000}
+  ],
+  "lock": {"id":"lock-1","frames":[165,195]},
+  "expected": {
+    "frame": 180,
+    "previewFrames": [179,180],
+    "evidence": ["cut-6s","speech-scan-1"],
+    "rejected": [
+      {"candidateId":"cut-2s","reason":"speech","blockingId":"speech-1"},
+      {"candidateId":"cut-4s","reason":"speech","blockingId":"speech-2"}
+    ],
+    "locked": {
+      "result":"no_safe_cut",
+      "rejected":["cut-2s","cut-4s","cut-6s"],
+      "extra":{"candidateId":"cut-6s","reason":"lock","blockingId":"lock-1"}
+    }
+  },
+  "vfr": {
+    "pts":[
+      [0,1],[1,30],[1,15],[1,10],[2,15],[1,6],[1,5],[7,30],[4,15],
+      [2,1],[61,30],[31,15],[21,10],[32,15],[13,6],[11,5],[67,30],[34,15]
+    ],
+    "endUs":2300000,
+    "queries":[
+      {"atUs":1000000,"expected":[4,15]},
+      {"atUs":1999999,"expected":[4,15]},
+      {"atUs":2000000,"expected":[2,1]},
+      {"atUs":2299999,"expected":[34,15]},
+      {"atUs":2300000,"expected":null}
+    ]
+  }
+}

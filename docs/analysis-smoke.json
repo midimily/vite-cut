@@ -1,0 +1,134 @@
+{
+  "worker": "vite-cut-analysis 0.4.0-alpha.1",
+  "binarySha256": "92a66ed20101099d9252a1958f77586143a74ff6b0bcba10ef7596be07bca512",
+  "concat": "81012e14545df3854928043e831df9d190dc02ff",
+  "pi": "d5c6ac060b2949b62a0ff274da7e27fb10ed0cbb",
+  "whisperSha256": "60ed5bc3dd14eea856493d334349b405782ddcaf0028d4b5df4088345fba2efe",
+  "fixture": "synthetic-zh-1",
+  "fingerprints": {
+    "dialogue": "fd662a4befccc562c7bef87aa66b5ae627eb32ceeb65c092a1f7c5ce76717370",
+    "clock": "e9f4e3e7db8688b0e84ba85cdfe57e45b609c570f4c5dad240ffc665d753af4f",
+    "flat": "16f8bab82757fb27a1c43cc72305e243b51d7d84b6447a78fcf06743502d7ee4",
+    "flash": "8152c4e1602598a90154e0274c22ff8f273a8cfbbe2d708f2d08d7040d74b76f",
+    "voice": "c2bcdb22f20d054e34775c279b1638ffacbd24a644bdf15ff8645e61aa89126f",
+    "silent": "77a5faba3996f8e3fded5d049e2df2d5a6e69de0c1bfb3c0054b44217bf64101",
+    "cuts": "e3781d6ec7a502cbee4e4e8f5729b0f4c387709638b65ca74df4b1b4f876584d"
+  },
+  "elapsedMs": {
+    "shots": 55,
+    "vad": 38,
+    "whisper": 356,
+    "framing": 1162,
+    "beats": 456
+  },
+  "metrics": {
+    "cuts": {
+      "hits": 3,
+      "predicted": 3,
+      "expected": 3,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "maxErrorUs": 0
+    },
+    "speechEnvelope": {
+      "hits": 190,
+      "predicted": 193,
+      "expected": 201,
+      "precision": 0.9844559585492227,
+      "recall": 0.945273631840796,
+      "f1": 0.9644670050761421
+    },
+    "whisper": {
+      "model": "base",
+      "status": "completed",
+      "rawCharError": 0.23529411764705882,
+      "searchCharError": 0,
+      "anchorOnly": 1,
+      "startErrorUs": 30000,
+      "endErrorUs": 67778
+    },
+    "beats": {
+      "hits": 40,
+      "predicted": 40,
+      "expected": 40,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "maxErrorUs": 11093
+    },
+    "downbeats": {
+      "hits": 10,
+      "predicted": 28,
+      "expected": 10,
+      "precision": 0.35714285714285715,
+      "recall": 1,
+      "f1": 0.5263157894736842,
+      "maxErrorUs": 10578
+    },
+    "bpm": 119.93956279801674,
+    "framingSamples": 32,
+    "personCandidates": 126
+  },
+  "review": {
+    "status": "review",
+    "blocked": [
+      {
+        "cut": "cut-0",
+        "atUs": 2000000,
+        "overlaps": [
+          "speech-0"
+        ]
+      },
+      {
+        "cut": "cut-1",
+        "atUs": 4000000,
+        "overlaps": [
+          "speech-1"
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "cut": "cut-2",
+        "atUs": 6000000,
+        "nearestBeat": {
+          "id": "beat-11",
+          "offsetUs": -240186
+        }
+      }
+    ]
+  },
+  "revision": {
+    "status": "no_safe_cut",
+    "blocked": [
+      {
+        "cut": "cut-0",
+        "atUs": 2000000,
+        "overlaps": [
+          "speech-0"
+        ]
+      },
+      {
+        "cut": "cut-1",
+        "atUs": 4000000,
+        "overlaps": [
+          "speech-1"
+        ]
+      },
+      {
+        "cut": "cut-2",
+        "atUs": 6000000,
+        "overlaps": [
+          "lock-0"
+        ]
+      }
+    ],
+    "candidates": []
+  },
+  "flatCandidatesUs": [
+    2000000,
+    4000000,
+    6000000
+  ]
+}

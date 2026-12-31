@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "project": "vite-cut",
+  "purpose": "development_baseline",
+  "capturedAt": "2026-12-29T10:30:17+00:00",
+  "sources": {
+    "pi": {
+      "localHint": "../pi",
+      "remote": "https://github.com/earendil-works/pi.git",
+      "branchAtCapture": "main",
+      "commit": "d5c6ac060b2949b62a0ff274da7e27fb10ed0cbb",
+      "tree": "e48554278d0b7c7f1809d972bfea9fb55ccd5224",
+      "commitTime": "2026-12-28T02:37:06Z",
+      "nearestTag": "v1.12.0",
+      "tagCommit": "145f6b3a1f9239e82e587ad60a17290227ae1b55",
+      "commitsAfterTag": 62,
+      "describe": "v1.12.0-62-gd5c6ac060b",
+      "trackedClean": true,
+      "excludedUntracked": [],
+      "inputSha256": {
+        "package-lock.json": "ec717e40a1aa401510974284312aa78271a23d3aecc56fef0623cbd31c6742c4",
+        "nix/model-catalog.json": "e6928008587fceb8fa71d80ef9c0711a4dd22e5f6615f40447a6c998c87f7310"
+      },
+      "noticeSha256": {
+        "LICENSE": "4780a6e9d4b2213784027092b8f305d49059728495fab1ddb93f3c6fb8b283c7",
+        "packages/mcp/THIRD_PARTY_NOTICES/modelcontextprotocol-typescript-sdk.txt": "5e13dbbc1d120fc2a03cecde7c91424ae2d7de11b63d58ded2f4431e261ee50d",
+        "packages/schema/THIRD_PARTY_NOTICES/typebox-LICENSE": "e8a7cc256941a26ba8234f04390165243a4d42f74fd6491934140605bf7eae2d"
+      },
+      "components": {
+        "@earendil-works/pi-ai": {
+          "source": "packages/ai",
+          "declaredVersion": "1.12.0",
+          "node": ">=22.19.0",
+          "scope": "candidate"
+        },
+        "@earendil-works/pi-agent-core": {
+          "source": "packages/agent",
+          "declaredVersion": "1.12.0",
+          "node": ">=22.19.0",
+          "scope": "candidate"
+        },
+        "@earendil-works/pi-codemode": {
+          "source": "packages/codemode",
+          "declaredVersion": "1.12.0",
+          "node": ">=22.19.0",
+          "scope": "candidate"
+        },
+        "@earendil-works/pi-mcp": {
+          "source": "packages/mcp",
+          "declaredVersion": "1.12.0",
+          "node": ">=22.19.0",
+          "scope": "candidate"
+        },
+        "@earendil-works/pi-schema": {
+          "source": "packages/schema",
+          "declaredVersion": "1.12.0",
+          "node": ">=22.19.0",
+          "scope": "candidate"
+        },
+        "@earendil-works/pi-telemetry": {
+          "source": "packages/telemetry",
+          "declaredVersion": "1.12.0",
+          "node": ">=22.19.0",
+          "scope": "candidate"
+        },
+        "@earendil-works/pi-durable": {
+          "source": "packages/durable",
+          "declaredVersion": "1.12.0",
+          "node": ">=22.19.0",
+          "scope": "optional"
+        },
+        "@earendil-works/chord": {
+          "source": "packages/chord",
+          "declaredVersion": "1.12.0",
+          "node": ">=22.19.0",
+          "scope": "optional"
+        },
+        "@earendil-works/pi-roam": {
+          "source": "apps/roam",
+          "declaredVersion": "1.12.0",
+          "node": ">=26.15.1",
+          "scope": "reference"
+        }
+      },
+      "modelData": {
+        "manifest": "packages/ai/src/providers/data/.manifest.json",
+        "status": "missing_at_capture",
+        "artifactSha256": null,
+        "manifestSha256": null
+      }
+    },
+    "concat": {
+      "localHint": "../concat",
+      "remote": "https://github.com/jub0t/concat.git",
+      "branchAtCapture": "main",
+      "commit": "81012e14545df3854928043e831df9d190dc02ff",
+      "tree": "930d048e2a2287df5f0cb7424e8f95d1016a1abf",
+      "commitTime": "2026-12-27T14:46:44+05:00",
+      "nearestTag": "v0.2.15",
+      "tagCommit": "00d2365aeb0efbd77ac02a5229e46b8ea7546773",
+      "commitsAfterTag": 6,
+      "describe": "v0.2.15-6-g81012e14",
+      "trackedClean": true,
+      "excludedUntracked": [
+        "docs/ARCHITECTURE.zh-Hans.md"
+      ],
+      "inputSha256": {
+        "src/Cargo.lock": "3d8a035b07f5142848700953e46064e29c668fa0fa029d8199b35fe2c67f0921",
+        "src/rust-toolchain.toml": "60aa4bcfba11dcfd5375739ebcb3cf6a4b38f4e800ba4839c6b23e22c9501dcc",
+        "scripts/ci/deps.lock": "4fc2e42fbbc393b0946a535e50ca38adc3f967a457a4d186a688112461f2ba73"
+      },
+      "noticeSha256": {
+        "LICENSE": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+        "LICENSING.md": "cf8d421c4c8eb795f523b1e1492d25dda231fca24e0a2156230810368fbde249",
+        "LICENSE-FREE.md": "bbd33a86cb271f68dd1657b5e9471985e1f87c000d67c24a091499d9a16eecd6",
+        "LICENSE-COMMERCIAL.md": "6ade7a435a1448ca2709e21eec94166e29bc19a6d1a3cf99da3d8f0cac3e8473",
+        "TRADEMARK.md": "b71cf70d9cdfd2752e7140fa5a0b533d1c721249248551417f81a8b9e43dd5fd",
+        "THIRD_PARTY_NOTICES.md": "1ed7cefbac5fe6866733ed96ed9745ce918bc125db8f108b4c74b35dcd1cf197",
+        "src/crates/concat-speech/assets/beat-this/LICENSE": "909ab6549794a18e9bb243aacfadda4a5f308436fc2846f350755c53c4f06ae1",
+        "src/crates/concat-speech/voices/README.md": "c2078358c78e3e42dbf22ffd3546a21c42cf87332f52f9ffba8f16a9eea61937",
+        "src/crates/concat-vision/models/NOTICE.md": "e58503f02e675507c4ec270443763ff8b699e0a9e392cc0cf1a3e6cc8d8013ad"
+      },
+      "analysisAssetSha256": {
+        "src/crates/concat-speech/assets/ggml-silero-v6.2.0.bin": "2aa269b785eeb53a82983a20501ddf7c1d9c48e33ab63a41391ac6c9f7fb6987",
+        "src/crates/concat-speech/assets/beat-this/small0.onnx": "399dd34ffbaeea053c13edd3bcd4e76fb41e11acd6704bffdd54010bc8a45fcc",
+        "src/crates/concat-vision/models/faces.onnx": "6e72e78a058a3de865a26b6a13e24fc4dfb0780d9befda769cbf66b0a776073a",
+        "src/crates/concat-vision/models/selfie-segmentation.onnx": "3241ac4ad8aa35bdaf33946776db29f7c283a413aa0b0dacb9483594b4531aad"
+      },
+      "workspaceVersion": "0.2.15",
+      "rustToolchain": "1.95.0",
+      "candidateCrates": [
+        "concat-api",
+        "concat-mcp",
+        "concat-doc",
+        "concat-host",
+        "concat-render",
+        "concat-media",
+        "concat-footage",
+        "concat-speech",
+        "concat-vision",
+        "concat-export",
+        "concat-worker"
+      ],
+      "observedMacProbe": {
+        "binaryHint": "target/Concat.app/Contents/MacOS/concat",
+        "binarySha256": "add6fbdb43dc914ab8933ffaa4e723318415bee0e9459b1f8ae99193188e4d39",
+        "platform": "darwin-arm64",
+        "args": [
+          "--mcp",
+          "headless"
+        ],
+        "version": "0.2.15",
+        "apiVersion": "0.2",
+        "protocol": "2025-11-25",
+        "mode": "headless",
+        "toolCount": 50,
+        "toolsWithOutputSchema": 0,
+        "toolSchemasSha256": "b9df649c20f6d40989dd86ba686934dc62bcf62bc596c1c7bd343032457e2f00"
+      }
+    }
+  },
+  "integrations": [
+    {
+      "source": "pi",
+      "commit": "d5c6ac060b2949b62a0ff274da7e27fb10ed0cbb",
+      "sourcePaths": ["packages/agent", "packages/ai", "packages/schema", "packages/telemetry", "packages/mcp", "packages/codemode"],
+      "mode": "package_dependency",
+      "destination": "packages/agent/director.mjs",
+      "licenseFiles": [
+        "LICENSE",
+        "packages/mcp/THIRD_PARTY_NOTICES/modelcontextprotocol-typescript-sdk.txt",
+        "packages/schema/THIRD_PARTY_NOTICES/typebox-LICENSE"
+      ],
+      "patches": [],
+      "tests": ["npm run setup:pi -- --agent", "npm run test:director", "npm run test:offline"],
+      "owner": "智能体（待认领）"
+    },
+    {
+      "source": "pi",
+      "commit": "d5c6ac060b2949b62a0ff274da7e27fb10ed0cbb",
+      "sourcePaths": ["packages/codemode"],
+      "mode": "package_dependency",
+      "destination": "packages/agent/director-probe.mjs",
+      "licenseFiles": ["LICENSE"],
+      "patches": [],
+      "tests": ["npm run setup:pi", "npm run test:analysis", "npm run test:index"],
+      "owner": "智能体（待认领）"
+    },
+    {
+      "source": "concat",
+      "commit": "81012e14545df3854928043e831df9d190dc02ff",
+      "sourcePaths": [
+        "src/crates/concat-core",
+        "src/crates/concat-host",
+        "src/crates/concat-media",
+        "src/crates/concat-footage",
+        "src/crates/concat-speech",
+        "src/crates/concat-vision",
+        "src/patches/whisper-rs-sys"
+      ],
+      "mode": "compiled_link",
+      "destination": "native/analysis",
+      "licenseFiles": [
+        "LICENSE", "LICENSING.md", "LICENSE-FREE.md", "LICENSE-COMMERCIAL.md",
+        "TRADEMARK.md", "THIRD_PARTY_NOTICES.md",
+        "src/crates/concat-speech/assets/beat-this/LICENSE",
+        "src/crates/concat-vision/models/NOTICE.md"
+      ],
+      "patches": [],
+      "tests": ["npm run build:analysis", "npm run audit:analysis", "npm run test:analysis", "npm run test:index"],
+      "owner": "媒体引擎（待认领）"
+    },
+    {
+      "source": "concat",
+      "commit": "81012e14545df3854928043e831df9d190dc02ff",
+      "sourcePaths": ["src/crates/concat-media/fixtures", "src/crates/concat-speech/voices"],
+      "mode": "test_fixtures",
+      "destination": "tests/e2e/media-index.mjs",
+      "licenseFiles": ["LICENSE", "src/crates/concat-speech/voices/README.md"],
+      "patches": [],
+      "tests": ["npm run test:index", "npm run test:offline"],
+      "owner": "媒体引擎（待认领）"
+    },
+    {
+      "source": "pi",
+      "commit": "d5c6ac060b2949b62a0ff274da7e27fb10ed0cbb",
+      "sourcePaths": [
+        "packages/schema",
+        "packages/mcp"
+      ],
+      "mode": "package_dependency",
+      "destination": "packages/concat-adapter/client.mjs",
+      "licenseFiles": [
+        "LICENSE",
+        "packages/mcp/THIRD_PARTY_NOTICES/modelcontextprotocol-typescript-sdk.txt",
+        "packages/schema/THIRD_PARTY_NOTICES/typebox-LICENSE"
+      ],
+      "patches": [],
+      "tests": [
+        "npm run setup:pi",
+        "npm run probe",
+        "npm run replay"
+      ],
+      "owner": "构建与智能体（待认领）"
+    },
+    {
+      "source": "pi",
+      "commit": "d5c6ac060b2949b62a0ff274da7e27fb10ed0cbb",
+      "sourcePaths": [
+        "packages/ai/catalog",
+        "packages/ai/scripts/check-model-data.ts",
+        "packages/ai/scripts/model-data.ts"
+      ],
+      "mode": "build_tool",
+      "destination": "docs/model-catalog.json",
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "patches": [],
+      "tests": [
+        "npm run catalog",
+        "npm --prefix .local/pi run check:model-data",
+        "npm run models:inspect"
+      ],
+      "owner": "智能体（待认领）"
+    },
+    {
+      "source": "concat",
+      "commit": "81012e14545df3854928043e831df9d190dc02ff",
+      "sourcePaths": [
+        "src/crates/concat-mcp",
+        "src/crates/concat-api",
+        "src/crates/concat-doc/src/time.rs"
+      ],
+      "mode": "development_subprocess",
+      "destination": "packages/concat-adapter",
+      "licenseFiles": [
+        "LICENSE",
+        "LICENSING.md",
+        "LICENSE-FREE.md",
+        "LICENSE-COMMERCIAL.md",
+        "TRADEMARK.md",
+        "THIRD_PARTY_NOTICES.md"
+      ],
+      "patches": [],
+      "tests": [
+        "npm run probe",
+        "npm run replay -- --export",
+        "npm run recovery"
+      ],
+      "owner": "媒体引擎（待认领）"
+    },
+    {
+      "source": "concat",
+      "commit": "81012e14545df3854928043e831df9d190dc02ff",
+      "sourcePaths": [
+        "src/crates/concat-mcp/src/tools.rs",
+        "src/crates/concat-api/src/wire.rs",
+        "src/crates/concat-doc/src/time.rs"
+      ],
+      "mode": "development_subprocess",
+      "destination": "packages/drafts",
+      "licenseFiles": [
+        "LICENSE",
+        "LICENSING.md",
+        "LICENSE-FREE.md",
+        "LICENSE-COMMERCIAL.md",
+        "TRADEMARK.md",
+        "THIRD_PARTY_NOTICES.md"
+      ],
+      "patches": [],
+      "tests": ["npm run test:draft -- --export", "npm run test:mac -- --export", "npm run test:offline"],
+      "owner": "媒体引擎（待认领）"
+    },
+    {
+      "source": "concat",
+      "commit": "81012e14545df3854928043e831df9d190dc02ff",
+      "sourcePaths": [
+        "src/crates/concat-api",
+        "src/crates/concat-mcp",
+        "src/crates/concat-host",
+        "src/crates/concat-render",
+        "src/crates/concat-worker",
+        "src/scripts/ffmpeg-macos.sh",
+        "scripts/ci/deps.lock",
+        "src/patches"
+      ],
+      "mode": "compiled_link",
+      "destination": "native/engine",
+      "licenseFiles": [
+        "LICENSE",
+        "LICENSING.md",
+        "LICENSE-FREE.md",
+        "LICENSE-COMMERCIAL.md",
+        "TRADEMARK.md",
+        "THIRD_PARTY_NOTICES.md"
+      ],
+      "patches": [],
+      "tests": [
+        "npm run build:engine",
+        "npm run engine -- probe",
+        "npm run engine -- renderer",
+        "npm run engine -- replay --export",
+        "npm run engine -- recovery"
+      ],
+      "owner": "媒体引擎（待认领）"
+    }
+  ]
+}

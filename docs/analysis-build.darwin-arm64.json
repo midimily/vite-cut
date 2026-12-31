@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "platform": "darwin-arm64",
+  "version": "vite-cut-analysis 0.4.0-alpha.1",
+  "commit": "81012e14545df3854928043e831df9d190dc02ff",
+  "rustc": "rustc 1.95.0 (59807616e 2026-04-14)",
+  "cargoLockSha256": "ee8562c0731c15102977f0c1372183bc7dbd6450f078d57f414cf16dc6f305e7",
+  "ffmpeg": {
+    "url": "https://ffmpeg.org/releases/ffmpeg-8.1.4.tar.xz",
+    "checksum": "8155bdaf6640bfcec206d543a152832d1737a225eb64edf7d9e4f912f0f04bac",
+    "filename": "ffmpeg-8.1.4.tar.xz"
+  },
+  "ort": {
+    "version": "1.28.0",
+    "archiveSha256": "6934874e2e953576d9c1db47ff1af39c62c4f4220dbe6f988e131f72879674c7",
+    "staticSha256": "d68759bf6c644dd5c6cb4e735699fba89e431b49ca588f73c11ee1c48ba838b3"
+  },
+  "inputs": {
+    "cargo": "5c4d93455ada8d6e25ab2cee8f8903151a22279d464cc576d26fafb77844638e",
+    "main": "b6436a49a5c6b8530458fa0c8651c9a78811a7fa195be97844d92387dacee7cd",
+    "searchText": "28c56dabb05c8d5959ff194ab86cf4c2a3650182bfc27b80d0e55310f3ff2772"
+  },
+  "files": {
+    "bin/vite-cut-analysis": "92a66ed20101099d9252a1958f77586143a74ff6b0bcba10ef7596be07bca512",
+    "Frameworks/libSvtAv1Enc.4.3.0.dylib": "52b53dc2258521cff168638c4d4be5394ffc154d2ce87cb4a9aa514d6755a7bd",
+    "Frameworks/libavcodec.62.28.104.dylib": "772be228043fd830536748397177916b17b157d86444c79102f6e5ce7daa55de",
+    "Frameworks/libavfilter.11.14.104.dylib": "38b3187c55e3c6f850510408049ae1023652a325d7ce3034f0f716050d040515",
+    "Frameworks/libavformat.62.12.104.dylib": "5f007a7263a0357ae4614cd4589e5aefd029798bb8677424796e9b9ac70f84ee",
+    "Frameworks/libavutil.60.26.104.dylib": "8dae8ac9effc638d6015f13c251c8ad780fa20ffafd52842949561ddb39db56d",
+    "Frameworks/libdav1d.7.dylib": "bac1c0f21aeb491a0038027bd7155d7af2f0418d21539486f8c5a565a9afc94c",
+    "Frameworks/libopus.0.dylib": "b82b5e164c0c7868f72a7a2e53df73c02f96339a94714157da7b95e66e4c7dbc",
+    "Frameworks/libswresample.6.3.104.dylib": "fca1b659ae4f3e728d75ea4766f8fccf7907f8b41238a7d9b4777b293deb5a3f",
+    "Frameworks/libswscale.9.5.104.dylib": "27b0d5c5e607b133dc728f58b800dba87e30c8e0182e7535de6c7fcdf31791de",
+    "Frameworks/libvpx.12.dylib": "6b69a363d87e3514ea2477d7946ef5107fca9bcfa34382aea0e47673321a1b0b",
+    "bin/vite-cut-search-text": "fd8ea23135586599e945d1da6c87ee5107bfd5dcc6498f155900ef565081e79a"
+  }
+}

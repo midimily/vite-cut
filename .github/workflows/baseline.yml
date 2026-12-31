@@ -1,0 +1,98 @@
+name: Development baseline
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  baseline:
+    name: Verify sources, build the Mac app and probe the engine
+    runs-on: macos-26
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: '22.22.3'
+          package-manager-cache: false
+      - name: Check architecture and read locked commits
+        id: refs
+        shell: bash
+        env:
+          EXPECTED_PLATFORM: darwin-arm64
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from 'node:assert/strict';
+          import { appendFileSync } from 'node:fs';
+          import lock from './upstreams.lock.json' with { type: 'json' };
+          assert.equal(`${process.platform}-${process.arch}`, process.env.EXPECTED_PLATFORM);
+          for (const name of ['pi', 'concat']) {
+            const { commit } = lock.sources[name];
+            assert.match(commit, /^[a-f0-9]{40}$/);
+            appendFileSync(process.env.GITHUB_OUTPUT, `${name}=${commit}\n`);
+          }
+          const { rustToolchain } = lock.sources.concat;
+          assert.match(rustToolchain, /^\d+\.\d+\.\d+$/);
+          appendFileSync(process.env.GITHUB_OUTPUT, `rust=${rustToolchain}\n`);
+          NODE
+      - run: npm test
+      - name: Replay Dive fixtures without the app, media worker or desktop access
+        run: npm run test:dive
+      - name: Check out Pi
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: earendil-works/pi
+          ref: ${{ steps.refs.outputs.pi }}
+          path: .local/sources/pi
+          persist-credentials: false
+      - name: Check out Concat
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: jub0t/concat
+          ref: ${{ steps.refs.outputs.concat }}
+          path: .local/sources/concat
+          persist-credentials: false
+      - name: Check the Concat analysis inventory and model digests
+        run: npm run audit:analysis -- --concat .local/sources/concat
+      - name: Install the locked Rust toolchain
+        shell: bash
+        env:
+          CHANNEL: ${{ steps.refs.outputs.rust }}
+          EXPECTED_HOST: aarch64-apple-darwin
+        run: |
+          set -euo pipefail
+          rustup toolchain install "$CHANNEL" --profile minimal --no-self-update
+          rustup run "$CHANNEL" rustc -vV
+          test "$(rustup run "$CHANNEL" rustc -vV | awk '/^host:/ {print $2}' | tr -d '\r')" = "$EXPECTED_HOST"
+          echo "RUSTUP_TOOLCHAIN=$CHANNEL" >> "$GITHUB_ENV"
+      - name: Verify both source snapshots
+        run: npm run verify -- --pi .local/sources/pi --concat .local/sources/concat
+      - name: Build Pi in an isolated copy
+        run: npm run setup:pi -- --pi .local/sources/pi
+      - name: Prepare FFmpeg build dependencies and libclang on macOS
+        shell: bash
+        run: |
+          set -euo pipefail
+          brew install cmake dylibbundler pkgconf libvpx svt-av1 opus dav1d
+          pkg-config --modversion vpx SvtAv1Enc opus dav1d
+          clang_lib="$(dirname "$(xcrun --find clang)")/../lib"
+          test -f "$clang_lib/libclang.dylib"
+          echo "LIBCLANG_PATH=$clang_lib" >> "$GITHUB_ENV"
+      - name: Build vite-cut-engine from the locked Concat checkout
+        run: npm run build:engine -- --concat .local/sources/concat
+      # Hosted runners need no model weights or graphics device for a stdio probe.
+      - name: Verify native MCP capabilities and write isolation
+        env:
+          VITE_CUT_ENGINE: native
+        run: npm run probe
+      - name: Exercise write boundaries and single-writer handoff
+        run: npm run engine -- isolation
+      - name: Build the Apple Silicon app and verify its signature
+        run: npm run build:mac

@@ -1,0 +1,23 @@
+# Isolated upstream checkouts, generated media, local projects and credentials
+/.local/
+.vite-cut-index/
+/private/
+/artifacts/
+.env
+.env.*
+!.env.example
+*.concat
+*.mov
+*.MOV
+*.mp4
+*.mp3
+*.heic
+*.HEIC
+*.wav
+node_modules/
+coverage/
+.DS_Store
+*.log
+
+# Local director review copies, previews and task exports
+DirectorDrafts/

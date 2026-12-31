@@ -1,0 +1,27 @@
+{
+  "v": 1,
+  "scope": { "session": "demo-screen", "epoch": 1, "source": "window", "sourceId": "win-A", "generation": 3 },
+  "events": [
+    {
+      "v": 1, "type": "observation", "session": "demo-screen", "epoch": 1, "id": "obs-32", "seq": 32,
+      "source": "window", "sourceId": "win-A", "generation": 3, "monoUs": 1066667, "receivedUs": 1119000,
+      "kind": "text.appeared", "origin": "ocr", "confidence": 0.97, "rect": [0.359375, 0.455556, 0.28125, 0.088889],
+      "text": "导出失败：磁盘空间不足", "frameRef": "buffer-32"
+    },
+    {
+      "v": 1, "type": "observation", "session": "demo-screen", "epoch": 1, "id": "end-35", "seq": 35,
+      "source": "window", "sourceId": "win-A", "generation": 3, "monoUs": 1166667, "receivedUs": 1167000,
+      "kind": "text.disappeared", "origin": "delta", "appearedId": "obs-32"
+    },
+    {
+      "v": 1, "type": "observation", "session": "demo-screen", "epoch": 1, "id": "scene-120", "seq": 120,
+      "source": "window", "sourceId": "win-A", "generation": 3, "monoUs": 4000000, "receivedUs": 4005000,
+      "kind": "scene.changed", "origin": "delta"
+    }
+  ],
+  "delayedReceiptUs": [1240000, 1167000, 4005000],
+  "expected": {
+    "history": ["obs-32", "end-35", "scene-120"],
+    "visible": ["obs-32"], "afterDisappearance": [], "durationUs": 100000, "lateByUs": 173333
+  }
+}

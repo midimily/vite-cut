@@ -1,0 +1,135 @@
+{
+  "platform": "darwin-arm64",
+  "node": "v22.22.3",
+  "concat": "81012e14545df3854928043e831df9d190dc02ff",
+  "worker": "539267983e9f88964ff2fea76031509c1e41d8545f15a12d850ec94e4ef763b8",
+  "cache": {
+    "coldStages": 18,
+    "resumedClip": [
+      "vad",
+      "whisper",
+      "beats"
+    ],
+    "warmStages": 0,
+    "interruptedMatchesFull": true,
+    "relinkedStages": 0,
+    "switchToTiny": {
+      "actions": [
+        "whisper"
+      ],
+      "status": "unavailable",
+      "reason": "missing_whisper_weights"
+    },
+    "speechResume": {
+      "ranges": [
+        {
+          "status": "range_reused",
+          "sourceUs": [
+            0,
+            5590000
+          ]
+        },
+        {
+          "status": "range_saved",
+          "sourceUs": [
+            16530000,
+            24000000
+          ]
+        }
+      ],
+      "identicalToRebuild": true
+    }
+  },
+  "inputs": {
+    "bed": "e9f4e3e7db8688b0e84ba85cdfe57e45b609c570f4c5dad240ffc665d753af4f",
+    "clip": "fd662a4befccc562c7bef87aa66b5ae627eb32ceeb65c092a1f7c5ce76717370",
+    "heic": "4676911545d3a9b863f12459d168be955cf6fa3b8100ebfde6635e753824705e",
+    "pq": "db94851701aa55036e325a02b87fd5999b7f4af8ae5c4741f653bd7a63c653b2",
+    "still": "aaeac6b8a475d80cf8edbf673df373956509456226d0c8c22f7d16f2116ac384",
+    "vfr": "6608b91eeb5cdc70828bf0bd058a42e033e3f4ea2cd50169d7f968a03b0513fd",
+    "pair": "db799018832d3025af4db5dc1e90e3cbf4c790a5b9dde185787f6ce58bb06a16"
+  },
+  "dialogue": {
+    "sourceUs": [
+      1030000,
+      5090000
+    ],
+    "frameUs": 3033333,
+    "pts": [
+      91,
+      30
+    ],
+    "samples16k": 64960,
+    "wordTimesExact": false
+  },
+  "firstBeatUs": 260578,
+  "vfr": {
+    "requestedUs": [
+      1000000,
+      2000000
+    ],
+    "displayedUs": [
+      266667,
+      2000000
+    ],
+    "pts": [
+      [
+        4,
+        15
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "irregular": {
+      "matchedPts": 25,
+      "requestedUs": 500000,
+      "displayedUs": 184678
+    }
+  },
+  "orientation": {
+    "still": {
+      "preview": [
+        180,
+        320
+      ],
+      "orientation": 6
+    },
+    "heic": {
+      "preview": [
+        180,
+        320
+      ],
+      "orientation": 6
+    },
+    "pq": {
+      "preview": [
+        180,
+        320
+      ],
+      "hdrTag": true
+    }
+  },
+  "review": {
+    "pi": "d5c6ac060b2949b62a0ff274da7e27fb10ed0cbb",
+    "implementation": "fixed-script",
+    "blockedUs": [
+      2000000,
+      4000000
+    ],
+    "candidateUs": 6000000,
+    "nearestBeatOffsetUs": -240186,
+    "locked": "no_safe_cut"
+  },
+  "audioOffsets": {
+    "picture-starts-late.mov": 500063,
+    "sound-starts-late.mov": 500063
+  },
+  "englishVadCounts": {
+    "bob-neufeld": 1,
+    "elizabeth-klett": 5,
+    "mark-f-smith": 2,
+    "ruth-golding": 4
+  }
+}

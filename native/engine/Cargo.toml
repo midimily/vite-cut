@@ -1,0 +1,16 @@
+[package]
+name = "vite-cut-engine"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+publish = false
+
+[dependencies]
+concat-api.workspace = true
+concat-mcp.workspace = true
+concat-host = { workspace = true, features = ["gpu"] }
+concat-worker.workspace = true
+concat-render.workspace = true
+serde_json.workspace = true
+# The fixed-plan host does not ship any ONNX Runtime or invoke inference.
+ort = { workspace = true, features = ["load-dynamic"] }

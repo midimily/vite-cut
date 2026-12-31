@@ -1,0 +1,679 @@
+{
+  "date": "2026-12-31",
+  "system": {
+    "platform": "darwin-arm64",
+    "kernel": "25.6.0",
+    "node": "v22.22.3",
+    "cpu": "Apple M1 Max",
+    "memoryBytes": 34359738368
+  },
+  "macOS": "26.6.2",
+  "reportSHA256": {
+    "dive-tuBjd8/summary.json": "39897817ed81d713eb491e8d82ddfb07c842fa0a7e16189a1d836303bc036201",
+    "dive-integration-Xj0OiK/summary.json": "035341af80c26bd890d41ea76a9eac50d04653ae5cc594a3e0ec9528b3ead408",
+    "dive-integration-Xj0OiK/Load/summary.json": "4e4d8e81a68a5b7b5563df694b1b86a9a3885ba162e2dbee8dc327fe9eeb2823",
+    "dive-stress-f0B2re/summary.json": "96a54ae9ce2b387f136cc7c07b98bbe11142652de80a3a5d66f48c30dff08e48",
+    "dive-voice-gFu6MA/summary.json": "d5640835a0b65da248209c405e51827d24ef9eeee2705229d873f49ee70539ad",
+    "dive-voice-oSSGk6/summary.json": "ccb0b32ab0eeb97b141e8248e6f321b465ce6a15c860ed0feadf86bb95a6a48e",
+    "dive-stream-hnhEPy/summary.json": "ec62fbf2aca15c3e26663d7cb3e53878136849d47fd4488d6af6f07d4f98d1db",
+    "dive-temporal-6MWgiC/summary.json": "6492e3ce36433fab5ba7a541ca222d389cf916a011166fa58b719703f1ab0e6f",
+    "dive-benchmark-wfCOho/summary.json": "eb2afee1bd4763d070d58488247333491850424af4ffef79f67161401129186c",
+    "dive-fixtures-ZRklob/manifest.json": "a510a04654921a49a10d940ce23377d483088a6d1e700e46429cb2870d18c048"
+  },
+  "replay": {
+    "status": "passed",
+    "groups": {
+      "cuts": {
+        "total": 27,
+        "passed": 27,
+        "failed": 0,
+        "untested": 0
+      },
+      "memory": {
+        "total": 32,
+        "passed": 32,
+        "failed": 0,
+        "untested": 0
+      },
+      "mock": {
+        "total": 154,
+        "passed": 154,
+        "failed": 0,
+        "untested": 0
+      },
+      "vision": {
+        "total": 154,
+        "passed": 154,
+        "failed": 0,
+        "untested": 0
+      }
+    },
+    "counts": {
+      "total": 367,
+      "passed": 367,
+      "failed": 0,
+      "untested": 0
+    },
+    "inputSha256": "fc4efa254322c8db6478694dc28e8578fca947998d5bdbdcf05335109ffc0458"
+  },
+  "integration": {
+    "signature": "verified",
+    "binaries": {
+      "app": "5d14598b49d1fbae32b3d5d978a1e2176cd4f94b3ee02d2fa5a4a7200eea3e81",
+      "engine": {
+        "version": "vite-cut-engine 0.1.0",
+        "binarySha256": "015f83d937280d1a1a1dce4ff6a1e9d342679426c1e80f649a7919fbec162428"
+      },
+      "analysis": {
+        "version": "vite-cut-analysis 0.4.0-alpha.2",
+        "binarySha256": "539267983e9f88964ff2fea76031509c1e41d8545f15a12d850ec94e4ef763b8"
+      },
+      "model": {
+        "version": "vite-dive-model 1",
+        "binarySha256": "32450013070570743695e2a7f6497102bdf461bca831eacb6e679f678e6733f6",
+        "whisperSha256": "60ed5bc3dd14eea856493d334349b405782ddcaf0028d4b5df4088345fba2efe"
+      }
+    },
+    "inputs": {
+      "dialogue.mov": "fd662a4befccc562c7bef87aa66b5ae627eb32ceeb65c092a1f7c5ce76717370",
+      "clock.wav": "e9f4e3e7db8688b0e84ba85cdfe57e45b609c570f4c5dad240ffc665d753af4f",
+      "vfr": "6608b91eeb5cdc70828bf0bd058a42e033e3f4ea2cd50169d7f968a03b0513fd",
+      "voice.aiff": "c2bcdb22f20d054e34775c279b1638ffacbd24a644bdf15ff8645e61aa89126f",
+      "pcm": "5d8edfa5d4fe337d4d8c1ad00ae326db8b66de3084ba5723cef30ca4c77d7b45",
+      "frame-179.jpg": "5be086d2e258268bf7699fe9a6a146b3e9bcc00f385ba85d81a9042aca093b38",
+      "frame-180.jpg": "f6aff6955fed72919c17ca90c6948552745a2ed8a0a991577b3cc77cbd62720e"
+    },
+    "groups": {
+      "Media": {
+        "sourceSha256": "2cbd286501fc82691832963708b68ba0f504674a528b2b4f9488c3c6694b4767",
+        "compileMs": 4869,
+        "binarySha256": "2f83eff72d195d5369fe75b82ae518c0703adba4b47bb55666da0659244e1821",
+        "elapsedMs": 4149,
+        "counts": {
+          "total": 20,
+          "passed": 20,
+          "failed": 0,
+          "untested": 0
+        },
+        "checks": [
+          "shots",
+          "speech",
+          "safe",
+          "pictures",
+          "no_safe_cut",
+          "muted",
+          "trim",
+          "no_audio",
+          "vfr",
+          "roundtrip",
+          "range-0",
+          "range-1",
+          "range-2",
+          "range-3",
+          "range-4",
+          "stale",
+          "no_video",
+          "timeout",
+          "cancel",
+          "cleanup"
+        ],
+        "requestedUs": [
+          1000000,
+          1999999,
+          2000000,
+          2299999
+        ],
+        "safeFrame": 180,
+        "cutPTS": [
+          [
+            179,
+            30
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "vfrPTS": [
+          [
+            4,
+            15
+          ],
+          [
+            4,
+            15
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            34,
+            15
+          ]
+        ],
+        "status": "passed"
+      },
+      "Edit": {
+        "sourceSha256": "12ece51ad7e65c56db012485328f3046e9ef6eacf467f319e8c179f47f6f5b28",
+        "compileMs": 9582,
+        "binarySha256": "2f39031c11ca4fde9d366eec0324371bb85e83acfbda7fe3cc52cd2bbecc0b53",
+        "elapsedMs": 4741,
+        "counts": {
+          "total": 16,
+          "passed": 16,
+          "failed": 0,
+          "untested": 0
+        },
+        "checks": [
+          "T05.mapping",
+          "T05.lock",
+          "T05.lock-change",
+          "T07.source",
+          "T07.wrong-gate",
+          "T05.revision",
+          "T05.split",
+          "T05.duplicate",
+          "T05.parent",
+          "T04.stop",
+          "T05.before-save",
+          "T05.after-save",
+          "T05.mix",
+          "T05.restart",
+          "T05.keyframes",
+          "T04.manual-gate"
+        ],
+        "previewFrames": [
+          179,
+          180
+        ],
+        "gateOnly": {
+          "samples": 100,
+          "p95Us": 0.042,
+          "maxUs": 0.292,
+          "postStopWrites": 0
+        },
+        "status": "passed"
+      },
+      "Recovery": {
+        "sourceSha256": "a713a580ee0072737147ad774573fa1b7ffc585abefbb774ad33ef354c472773",
+        "compileMs": 6276,
+        "binarySha256": "3338bc1fdb29eb82f8ed7c68733276b1c066c939d7bc0052ea40c274ca465dde",
+        "elapsedMs": 3181,
+        "counts": {
+          "total": 2,
+          "passed": 2,
+          "failed": 0,
+          "untested": 0
+        },
+        "exits": [
+          81,
+          82
+        ],
+        "status": "passed"
+      },
+      "Capture": {
+        "sourceSha256": "391368d22cdeeb2b43114e4367fe69bb423babc07ddf62f59d6efb72891f331b",
+        "compileMs": 4700,
+        "binarySha256": "8641b0952f5cbf953a369cb323954a1edc2412e0a07b78070e6ab2b1015a73d5",
+        "elapsedMs": 4061,
+        "playerFrames": 60,
+        "sceneChanges": 1,
+        "intentionalFrameDrops": 107,
+        "desktopWrites": false,
+        "geometry": "passed",
+        "seek": "passed",
+        "replacement": "passed",
+        "delayedOCR": "passed",
+        "status": "passed"
+      },
+      "Desktop": {
+        "sourceSha256": "3fead9c981ef40bd03715ccab2f07cc73fd1c454fe355324a037edb4e6056d81",
+        "compileMs": 3273,
+        "binarySha256": "ff3ddb129c988ac9f4ae4e6cb2ce1c53a0cc1a39c8b1d959ddb1e48b66f27e68",
+        "elapsedMs": 684,
+        "counts": {
+          "total": 29,
+          "passed": 29,
+          "failed": 0,
+          "untested": 0
+        },
+        "checks": [
+          "ambiguous",
+          "changedIntent",
+          "disabled",
+          "drag",
+          "duplicate",
+          "expired",
+          "fill",
+          "focus",
+          "generation",
+          "hidden",
+          "inactive",
+          "interrupted",
+          "locked",
+          "movedControl",
+          "movedWindow",
+          "noProgress",
+          "noSubmit",
+          "noWritesAfterStop",
+          "outOfScope",
+          "pending",
+          "popup",
+          "press",
+          "relocate",
+          "sameName",
+          "scroll",
+          "sensitive",
+          "stale",
+          "taskExpired",
+          "unknown"
+        ],
+        "scope": "in_process_calibration",
+        "fixtureActions": 6,
+        "stopCalls": 100,
+        "stopP95Ns": 42,
+        "stopMaxNs": 10625,
+        "writesAfterStop": 0,
+        "status": "passed"
+      },
+      "Model": {
+        "sourceSha256": "be7f8d1367cbc3dab79271388bb3a7145d38f4ccdd14c3b068c5ccd757ec8015",
+        "compileMs": 2051,
+        "binarySha256": "21ba30a5084ce8ac1a81089600a76954ac61eb6294305640c410637bc9b68d46",
+        "elapsedMs": 13888,
+        "invalidRejected": 5,
+        "voiceColdMs": 625.400416,
+        "voiceWarmMs": 478.981333,
+        "speechRecognized": true,
+        "timeout": true,
+        "vision1Ms": [
+          11372.243458,
+          21.633875
+        ],
+        "vision3Ms": [
+          58.64025,
+          58.60725,
+          67.649625,
+          81.540459,
+          71.825542,
+          70.611167,
+          62.005166,
+          69.78,
+          72.303875,
+          70.082292
+        ],
+        "vision6Ms": [
+          150.832917,
+          149.448625
+        ],
+        "missing": true,
+        "status": "passed"
+      },
+      "Studio": {
+        "sourceSha256": "94bcac7df86103371c12617d7b6908eb6fb0a93c4df34a8576f335c175f3ecfd",
+        "compileMs": 13616,
+        "binarySha256": "7d7bf0b562a9980c7d7170c26f7e85044c2157a1014d10bd88546fb67346c7ff",
+        "elapsedMs": 19730,
+        "counts": {
+          "total": 27,
+          "passed": 27,
+          "failed": 0,
+          "untested": 0
+        },
+        "checks": [
+          "default-off",
+          "director",
+          "evidence",
+          "marker",
+          "no-safe-cut",
+          "seek",
+          "previous",
+          "speech-position",
+          "inspect-frame",
+          "local-vision",
+          "motion-uncertain",
+          "motion-rule",
+          "no-observed-command",
+          "signed-time",
+          "target-verified",
+          "no-target-substitution",
+          "lock-outside",
+          "audio-window",
+          "seek-revokes-confirmation",
+          "interrupted",
+          "late-ignored",
+          "stale-confirmation",
+          "branch",
+          "double-confirmation",
+          "reopened",
+          "vfr-hold",
+          "vfr-seek"
+        ],
+        "threeFrameQueryMs": [
+          588.229667,
+          254.502291,
+          293.714584,
+          293.144917,
+          288.596583
+        ],
+        "status": "passed"
+      },
+      "Load": {
+        "sourceSha256": "27a9cf43aeabfc009277825099e7ca009cc1c697d50024b2e56b410d7a6ab732",
+        "compileMs": 10750,
+        "binarySha256": "9348708c6dd0b9ef9daebcac69f6e24babb3beaabfb360672216ef875543b60b",
+        "elapsedMs": 18992,
+        "elapsedSeconds": 17.613041,
+        "loops": 2,
+        "playerFrames": 518,
+        "playerFPS": 29.410026354903735,
+        "frameDrops": 0,
+        "reportedDrops": 1128,
+        "released": true,
+        "exportsDecoded": 9,
+        "profiles": [
+          {
+            "images": 1,
+            "samples": 178,
+            "fullyConcurrent": 142,
+            "coldMs": [
+              370.575,
+              276.321,
+              284.675
+            ],
+            "warmSamples": 139,
+            "warmP50Ms": 24.972,
+            "warmP95Ms": 32.183,
+            "modelPeakRSS": 68747264,
+            "modelRSSMeasured": true,
+            "hostPeakRSS": 159219712
+          },
+          {
+            "images": 3,
+            "samples": 62,
+            "fullyConcurrent": 49,
+            "coldMs": [
+              339.038,
+              341.033,
+              334.55
+            ],
+            "warmSamples": 46,
+            "warmP50Ms": 73.989,
+            "warmP95Ms": 84.596,
+            "modelPeakRSS": 69042176,
+            "modelRSSMeasured": true,
+            "hostPeakRSS": 166625280
+          },
+          {
+            "images": 6,
+            "samples": 31,
+            "fullyConcurrent": 23,
+            "coldMs": [
+              404.097,
+              406.959,
+              417.659
+            ],
+            "warmSamples": 20,
+            "warmP50Ms": 143.203,
+            "warmP95Ms": 214.207,
+            "modelPeakRSS": 70926336,
+            "modelRSSMeasured": true,
+            "hostPeakRSS": 159318016
+          }
+        ],
+        "status": "passed"
+      },
+      "Rollback": {
+        "sourceSha256": "0e11fe6d4c21eea9c5c837c020453b6d0f7404dd18f5198f6501894315f55f21",
+        "compileMs": 5738,
+        "binarySha256": "51521ceaf8e868cc87ead90f8bf47ce346de31137a4636e994dfd1ddb4f0244b",
+        "elapsedMs": 4408,
+        "counts": {
+          "total": 5,
+          "passed": 5,
+          "failed": 0,
+          "untested": 0
+        },
+        "checks": [
+          "legacy-to-dive",
+          "dive-to-legacy",
+          "gain-curve",
+          "parent-unchanged",
+          "copy-unchanged"
+        ],
+        "status": "passed"
+      },
+      "Stress": {
+        "status": "untested",
+        "reason": "not_requested"
+      }
+    },
+    "untested": [
+      "live-window",
+      "microphone",
+      "desktop-input",
+      "T09",
+      "Skydive"
+    ]
+  },
+  "concurrentGaps": {
+    "ocr_limit": 971,
+    "region_limit": 157
+  },
+  "stressSeparateRun": {
+    "alertOpportunities": 900,
+    "baselineRSS": 84066304,
+    "closed": 900,
+    "currentRSS": 248201216,
+    "desktopActions": false,
+    "detected": 900,
+    "drainUs": 299,
+    "elapsedSeconds": 1800.477119,
+    "extraPeakBytes": 188891136,
+    "faultInjection": true,
+    "fps": 30,
+    "gapReasons": {
+      "frame_limit": 1,
+      "ocr": 163,
+      "player_skip": 2
+    },
+    "latencyMaxMs": 1135,
+    "latencyP95Ms": 369,
+    "loops": 150,
+    "misreads": 0,
+    "peakRSS": 272957440,
+    "playerDrops": 3,
+    "playerFPS": 29.740450147869947,
+    "playerFrames": 53547,
+    "postStopRSS": 247578624,
+    "released": true,
+    "status": "completed",
+    "suite": "T08-local",
+    "syntheticDrops": 163,
+    "syntheticFrames": 53988,
+    "syntheticSent": 53988,
+    "syntheticSkipped": 12,
+    "targetSeconds": 1800,
+    "v": 1,
+    "vision": true,
+    "windowCapture": "untested",
+    "within256MiB": true
+  },
+  "voice": {
+    "sameSourceAsFinalBuild": true,
+    "binarySha256": "3473ae23b0bb38c649c96849c7f5ce36c5a5229005e03bcc3420b80c1c35c844",
+    "weightsSha256": "60ed5bc3dd14eea856493d334349b405782ddcaf0028d4b5df4088345fba2efe",
+    "inputs": {
+      "native/dive-model/Model.swift": "ff401d53ace6692fbcab2d8b24156130417bc4c7facab26eb10ad7637f4bb0cc",
+      "apps/desktop/mac/Sources/DiveModel.swift": "e79b304473680a33a35e33f2c5063c4751528c53325b0bc82c553d63cdfd24e5",
+      "scripts/build-dive-model.mjs": "33e93da2850382409cc388cd7bb320f1241318bc4072f64fb92b2d25d0c5cef7"
+    },
+    "offline": {
+      "inputSha256": "57cd89952d22d1063bc765b4dbd73366dc8438f70378a2daf1fbef58863ff987",
+      "baseline": {
+        "positive": 100,
+        "recognized": 68,
+        "missed": 32,
+        "recall": 0.68,
+        "recognizedWithin500ms": 68,
+        "negative": 25,
+        "falseStops": 0,
+        "falsePositiveRate": 0,
+        "failed": 32,
+        "timeouts": 0,
+        "allMs": {
+          "n": 125,
+          "p50": 440.243084,
+          "p95": 457.088875,
+          "max": 747.481792
+        },
+        "recognizedMs": {
+          "n": 68,
+          "p50": 441.562459,
+          "p95": 457.088875,
+          "max": 470.099333
+        }
+      },
+      "shortContext": {
+        "positive": 100,
+        "recognized": 98,
+        "missed": 2,
+        "recall": 0.98,
+        "recognizedWithin500ms": 98,
+        "negative": 25,
+        "falseStops": 0,
+        "falsePositiveRate": 0,
+        "failed": 2,
+        "timeouts": 0,
+        "allMs": {
+          "n": 125,
+          "p50": 58.597542,
+          "p95": 120.249875,
+          "max": 258.691042
+        },
+        "recognizedMs": {
+          "n": 98,
+          "p50": 58.229333,
+          "p95": 133.617667,
+          "max": 258.691042
+        }
+      },
+      "status": "failed"
+    },
+    "streamed": {
+      "status": "failed",
+      "inputsSha256": "a05e816e5a4ee7315ead57d8d21df8e30929c719e111c20397516fa7e10a0e5f",
+      "voices": [
+        "Tingting",
+        "Meijia"
+      ],
+      "rates": [
+        160,
+        210
+      ],
+      "all": {
+        "positive": 100,
+        "recognized": 99,
+        "missed": 1,
+        "recall": 0.99,
+        "within500ms": 99,
+        "negative": 28,
+        "falseStops": 8,
+        "errors": 0,
+        "timeouts": 0,
+        "partialStops": 99,
+        "earlyStops": 50,
+        "postStopWrites": 0,
+        "observedMs": {
+          "n": 99,
+          "p50": 0,
+          "p95": 197.422,
+          "max": 327.345125
+        },
+        "signedMs": {
+          "n": 99,
+          "p50": -9.049208,
+          "p95": 197.422,
+          "max": 327.345125
+        },
+        "penalizedMs": {
+          "n": 100,
+          "p50": 0,
+          "p95": 197.422,
+          "max": 2000
+        },
+        "inferenceMs": {
+          "n": 185,
+          "p50": 48.371084,
+          "p95": 59.602917,
+          "max": 200.770667
+        },
+        "maxScheduleLagMs": 32.738875
+      },
+      "method": "独立测量最后一个 RMS 超过 0.005 的 20 毫秒音频块实际送达时刻，到调用 DiveGate.stop 返回。负延迟单列，observedMs 作零处理，penalizedMs 对漏检和超时记 2000 毫秒。",
+      "scope": "本机合成语音按实时时钟送入 DiveAudioWindow，流式推理和停止词解析后关闭实际动作闸。未使用真人、麦克风、硬件转换或真实编辑动作。"
+    }
+  },
+  "temporal": {
+    "v": 1,
+    "suite": "T09",
+    "seed": 20261231,
+    "annotationVersion": "colour-v1",
+    "inputSha256": "bbf7144872abc746dfe176fc45e9f0c26a8bd507e64a71317fcfd0fa235e963a",
+    "modelSha256": "ca05842e6610ea2f309f2e14f7bc1b567d9b6b686b29cb5478d21bcfb138fe49",
+    "status": "calibration_only",
+    "qualified": null,
+    "groups": 1,
+    "completeGroups": 1,
+    "hasToast": false,
+    "filesVerified": false,
+    "total": 4,
+    "measured": 4,
+    "matched": 4,
+    "missing": 0,
+    "accuracy": 1,
+    "variants": {
+      "forward": {
+        "total": 1,
+        "matched": 1,
+        "missing": 0
+      },
+      "reverse": {
+        "total": 1,
+        "matched": 1,
+        "missing": 0
+      },
+      "truncated": {
+        "total": 1,
+        "matched": 1,
+        "missing": 0
+      },
+      "absent": {
+        "total": 1,
+        "matched": 1,
+        "missing": 0
+      }
+    },
+    "failures": {
+      "missing": 0,
+      "timeout": 0,
+      "failed": 0,
+      "invented": 0,
+      "order": 0,
+      "evidence": 0
+    }
+  },
+  "benchmark": {
+    "planId": "0506d62ab3208295d11de1f4b53204e67453f260a78f7a96a0a744669a34db46",
+    "tracks": {
+      "inApp": 30,
+      "desktop": 60,
+      "collaboration": 30
+    },
+    "measured": 0,
+    "untested": 1080,
+    "reference": "Skydive 缺测，尚未证明等效。",
+    "fixtureFiles": 14
+  }
+}

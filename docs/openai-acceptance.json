@@ -1,0 +1,122 @@
+{
+  "provider": "openai",
+  "transport": "account",
+  "models": [
+    "gpt-6-luna"
+  ],
+  "calls": 61,
+  "visualCalls": 1,
+  "images": 9,
+  "estimatedMicroUsd": 40674,
+  "budgetMicroUsd": 2000000,
+  "tokenUsage": {
+    "input": 334640,
+    "output": 14369,
+    "cacheRead": 0,
+    "cacheWrite": 0
+  },
+  "attempts": [
+    {
+      "status": "needs_input",
+      "calls": 19,
+      "elapsedMs": 108950,
+      "estimatedMicroUsd": 14195,
+      "codeRuns": 1,
+      "rejected": [
+        "code",
+        "submit",
+        "submit",
+        "submit",
+        "submit"
+      ]
+    },
+    {
+      "status": "needs_input",
+      "calls": 7,
+      "elapsedMs": 37206,
+      "estimatedMicroUsd": 5885,
+      "codeRuns": 1,
+      "rejected": [
+        "submit",
+        "submit",
+        "submit"
+      ]
+    },
+    {
+      "status": "completed",
+      "calls": 11,
+      "elapsedMs": 38498,
+      "estimatedMicroUsd": 7592,
+      "codeRuns": 2,
+      "rejected": []
+    },
+    {
+      "status": "completed",
+      "calls": 6,
+      "elapsedMs": 22575,
+      "estimatedMicroUsd": 3451,
+      "codeRuns": 0,
+      "rejected": [
+        "submit"
+      ]
+    },
+    {
+      "status": "needs_input",
+      "calls": 14,
+      "elapsedMs": 31250,
+      "estimatedMicroUsd": 7757,
+      "codeRuns": 3,
+      "rejected": []
+    },
+    {
+      "status": "completed",
+      "calls": 4,
+      "elapsedMs": 14225,
+      "estimatedMicroUsd": 1794,
+      "codeRuns": 0,
+      "rejected": []
+    }
+  ],
+  "frames": [
+    900,
+    900
+  ],
+  "audioSeconds": [
+    30,
+    30
+  ],
+  "shotCount": 7,
+  "changedShot": 3,
+  "range": [
+    270,
+    360
+  ],
+  "outside": 810,
+  "inside": 90,
+  "maxOutside": 0,
+  "minInside": 49.890625,
+  "identicalMono8kPCM": true,
+  "voice": {
+    "timelineFrames": [
+      150,
+      270
+    ],
+    "sourceUs": [
+      7000000,
+      11000000
+    ],
+    "correlation": 0.9891770569507274,
+    "lagMs": 0,
+    "estimatedBedDb": {
+      "before": -5.003343626651082,
+      "during": -17.03144983679905,
+      "after": -5.332605335572503
+    },
+    "adjacentPartial": [
+      [
+        150,
+        162
+      ]
+    ]
+  }
+}

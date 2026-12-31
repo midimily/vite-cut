@@ -1,0 +1,31 @@
+{
+  "v": 1,
+  "fixture": "synthetic-zh-1",
+  "reference": {
+    "node": "v22.22.3",
+    "worker": "vite-cut-analysis 0.4.0-alpha.2",
+    "binarySha256": "539267983e9f88964ff2fea76031509c1e41d8545f15a12d850ec94e4ef763b8",
+    "concat": "81012e14545df3854928043e831df9d190dc02ff"
+  },
+  "inputs": {
+    "dialogue": "fd662a4befccc562c7bef87aa66b5ae627eb32ceeb65c092a1f7c5ce76717370",
+    "vfr": "6608b91eeb5cdc70828bf0bd058a42e033e3f4ea2cd50169d7f968a03b0513fd"
+  },
+  "expected": {
+    "durationUs": 8000000,
+    "cutsUs": [2000000, 4000000, 6000000],
+    "speechUs": [[1030000, 2620000], [2820000, 5090000]],
+    "safeFrames": [180],
+    "lockFrames": [165, 195],
+    "protectedSafeFrames": [],
+    "pictures": [
+      {"requestedUs": 3033333, "atUs": 3033333, "pts": [91, 30]},
+      {"requestedUs": 5966667, "atUs": 5966667, "pts": [179, 30]},
+      {"requestedUs": 6000000, "atUs": 6000000, "pts": [6, 1]}
+    ],
+    "vfr": [
+      {"requestedUs": 1000000, "atUs": 266667, "pts": [4, 15]},
+      {"requestedUs": 2000000, "atUs": 2000000, "pts": [2, 1]}
+    ]
+  }
+}

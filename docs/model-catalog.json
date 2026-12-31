@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "source": "pi",
+  "commit": "d5c6ac060b2949b62a0ff274da7e27fb10ed0cbb",
+  "generator": "npm run hydrate:model-data",
+  "sourceDefinitions": "packages/ai/catalog/sources/index.ts",
+  "check": "npm run check:model-data",
+  "generatedAt": "2026-12-29T10:43:06.136Z",
+  "providerCount": 44,
+  "manifestSha256": "1486771b7019fa5232777274d15bc9204645b32b0f6c93fb2e791fc752c41eb9",
+  "artifactSha256": "4321074e83d2d100e17144c49b566ec9e23fca2ef4a2f1d0927eeca880673db7"
+}

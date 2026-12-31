@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "annotationVersion": 1,
+  "fps": 30,
+  "frames": 180,
+  "width": 1280,
+  "height": 720,
+  "rect": [460, 328, 360, 64],
+  "text": "导出失败：磁盘空间不足",
+  "firstFrames": [30, 59],
+  "durations": [3, 6, 15, 30, 60],
+  "sceneFrame": 120,
+  "demoStart": 32,
+  "demoDuration": 3,
+  "negatives": ["none", "flash", "hover", "scroll"],
+  "negativeFramesEach": 4500
+}

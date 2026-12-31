@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "baseRevision": 0,
+  "timeline": {
+    "width": 1080,
+    "height": 1920,
+    "fpsNum": 30,
+    "fpsDen": 1,
+    "durationFrames": 900
+  },
+  "decisions": [
+    {
+      "assetId": "A",
+      "evidenceId": "tone-A",
+      "sourceUs": [0, 15000000],
+      "timelineFrames": [0, 450],
+      "keepSourceAudio": true,
+      "reason": "保留水平运动和第 8 至 11 秒的原声，验证校准音在原声前后降低和恢复。"
+    },
+    {
+      "assetId": "B",
+      "evidenceId": "tone-B",
+      "sourceUs": [0, 15000000],
+      "timelineFrames": [450, 900],
+      "keepSourceAudio": true,
+      "reason": "在第 15 秒切换运动方向，保留切点后的测试音以核对声画位置。"
+    }
+  ],
+  "bgm": {
+    "assetId": "bed",
+    "evidenceId": "calibration",
+    "sourceUs": [0, 30000000],
+    "timelineFrames": [0, 900],
+    "bgmGainDb": [[0, -4], [234, -4], [240, -16], [330, -16], [345, -4], [899, -4]],
+    "reason": "用连续校准音验证配乐轨的音量关键点。"
+  },
+  "lockedRanges": [[240, 330]]
+}

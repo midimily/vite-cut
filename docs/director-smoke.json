@@ -1,0 +1,132 @@
+{
+  "mode": "offline-fixtures",
+  "pi": "d5c6ac060b2949b62a0ff274da7e27fb10ed0cbb",
+  "protocol": "2025-11-25",
+  "tools": [
+    "assets",
+    "search",
+    "inspect",
+    "code",
+    "submit"
+  ],
+  "simulatedCalls": 4,
+  "paidCalls": 0,
+  "interruptedAfterSteps": 4,
+  "resumeTotalSteps": 8,
+  "elapsedMs": 446,
+  "scriptReads": 3,
+  "exitedAfterSteps": 6,
+  "remainingCalls": 1,
+  "plan": {
+    "schemaVersion": 2,
+    "baseRevision": 0,
+    "timeline": {
+      "width": 1080,
+      "height": 1920,
+      "fpsNum": 30,
+      "fpsDen": 1,
+      "durationFrames": 240
+    },
+    "decisions": [
+      {
+        "assetId": "clip",
+        "evidenceId": "ev_fbf28b53fb90ad2c25e12e7a79db7f20a998c2911c356902bdc1055efbeaf443",
+        "sourceUs": [
+          0,
+          6000000
+        ],
+        "timelineFrames": [
+          0,
+          180
+        ],
+        "reason": "保留整句一家人及前后停顿",
+        "keepSourceAudio": true
+      },
+      {
+        "assetId": "photo",
+        "evidenceId": "ev_ab4333988983c1938ae5c1d46c77ef9dfa11e52907ae8ce6ef527b6a0eb36f0e",
+        "sourceUs": null,
+        "timelineFrames": [
+          180,
+          240
+        ],
+        "reason": "在对白收尾后停留两秒",
+        "keepSourceAudio": false
+      }
+    ],
+    "bgm": {
+      "assetId": "bed",
+      "evidenceId": "ev_0c6229c08b383a37ce55656a27e78066e4967104fa4c2959789e8ca8e6d79965",
+      "sourceUs": [
+        0,
+        8000000
+      ],
+      "timelineFrames": [
+        0,
+        240
+      ],
+      "reason": "在说话前降低音量，结束后恢复",
+      "bgmGainDb": [
+        [
+          0,
+          -8
+        ],
+        [
+          29,
+          -20
+        ],
+        [
+          153,
+          -20
+        ],
+        [
+          178,
+          -8
+        ]
+      ]
+    },
+    "lockedRanges": [
+      [
+        30,
+        153
+      ]
+    ]
+  },
+  "repairReasons": [
+    "decisions[0].evidenceId: not a clip reference",
+    "required_dialogue_cut_or_muted",
+    "plan.baseRevision: stale or missing"
+  ],
+  "lockRejections": 1,
+  "transportChecks": {
+    "openai": {
+      "fixtureRequests": 2,
+      "adapterModel": "gpt-6-luna",
+      "identicalPlan": true,
+      "fixtureImageCounts": [
+        2,
+        0,
+        0
+      ]
+    },
+    "deepseek": {
+      "fixtureRequests": 2,
+      "adapterModel": "deepseek-flash",
+      "identicalPlan": true
+    }
+  },
+  "visual": {
+    "simulatedBatches": 1,
+    "images": 2,
+    "repeatBatches": 0
+  },
+  "rejected": [
+    "not_in_selection",
+    "not_in_selection",
+    "nested_limit",
+    "script_failed",
+    "script_timeout"
+  ],
+  "missingEvidence": "needs_input",
+  "projectWrites": 0
+}
